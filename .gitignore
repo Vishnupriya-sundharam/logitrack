@@ -1,0 +1,12 @@
+# secrets and environments
+.env
+venv/
+.venv/
+# data and databases 
+*.db
+data/raw/*.csv
+data/cleaned/*.csv
+# python / notebooks
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
